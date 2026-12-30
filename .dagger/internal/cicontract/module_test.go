@@ -73,21 +73,21 @@ func checkDependencySecurityPins(t *testing.T, module string) {
 		module  string
 		version string
 	}{
-		{module: "go.opentelemetry.io/otel/sdk", version: "v1.47.0"},
-		{module: "go.opentelemetry.io/otel/trace", version: "v1.47.0"},
-		{module: "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc", version: "v0.23.0"},
-		{module: "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp", version: "v0.23.0"},
-		{module: "go.opentelemetry.io/otel/log", version: "v1.47.0"},
-		{module: "go.opentelemetry.io/otel/sdk/log", version: "v1.47.0"},
-		{module: "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc", version: "v1.45.0"},
-		{module: "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp", version: "v1.45.0"},
-		{module: "go.opentelemetry.io/otel/exporters/otlp/otlptrace", version: "v1.45.0"},
-		{module: "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc", version: "v1.45.0"},
-		{module: "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp", version: "v1.45.0"},
-		{module: "google.golang.org/grpc", version: "v1.83.2"},
-		{module: "golang.org/x/net", version: "v0.60.0"},
-		{module: "golang.org/x/sys", version: "v0.48.0"},
-		{module: "golang.org/x/text", version: "v0.42.0"},
+		{module: "go.opentelemetry.io/otel/sdk", version: "v1.48.0"},
+		{module: "go.opentelemetry.io/otel/trace", version: "v1.48.0"},
+		{module: "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc", version: "v0.24.0"},
+		{module: "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp", version: "v0.24.0"},
+		{module: "go.opentelemetry.io/otel/log", version: "v1.48.0"},
+		{module: "go.opentelemetry.io/otel/sdk/log", version: "v1.48.0"},
+		{module: "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc", version: "v1.48.0"},
+		{module: "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp", version: "v1.48.0"},
+		{module: "go.opentelemetry.io/otel/exporters/otlp/otlptrace", version: "v1.48.0"},
+		{module: "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc", version: "v1.48.0"},
+		{module: "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp", version: "v1.48.0"},
+		{module: "google.golang.org/grpc", version: "v1.85.0"},
+		{module: "golang.org/x/net", version: "v0.63.0"},
+		{module: "golang.org/x/sys", version: "v0.50.0"},
+		{module: "golang.org/x/text", version: "v0.44.0"},
 	} {
 		requireModuleVersion(t, module, dependency.module, dependency.version)
 		requireNoModuleReplacement(t, module, dependency.module)

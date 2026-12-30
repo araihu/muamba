@@ -16,8 +16,8 @@ Local changes are limited to:
 - `logging.go`: use unified attribute types for stdio and structured log bodies.
 - `transform.go`: migrate OTLP conversion and preserve empty bodies, byte values,
   homogeneous arrays, mixed arrays and maps with the unified value model.
-- `go.mod`/`go.sum`: select OpenTelemetry core, SDK, trace and Logs v1.47.0,
-  OTLP log exporters v0.23.0, and x/net v0.60.0.
+- The module pins OpenTelemetry core, SDK, Logs, and the OTLP metric and trace
+  exporters to v1.48.0, the OTLP log exporters to v0.24.0, and x/net to v0.63.0.
 - `compat_test.go`: check value round trips, stdio/EOF records, structured logs,
   trace context, resources, and OTLP export/reexport through the new SDK.
 
